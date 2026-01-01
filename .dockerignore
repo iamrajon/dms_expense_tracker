@@ -1,0 +1,10 @@
+__pycache__/
+.env
+.venv
+.git
+.idea
+.vscode
+*.pyc
+
+fets-venv 
+api.http 
